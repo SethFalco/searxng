@@ -7750,6 +7750,15 @@
     },
     "regions": {}
   },
+  "staan": {
+    "all_locale": null,
+    "data_type": "traits_v1",
+    "regions": {
+      "fr-FR": "fr-fr",
+      "en-US": "en-us",
+      "de-DE": "de-de"
+    }
+  },
   "startpage": {
     "all_locale": null,
     "custom": {},
